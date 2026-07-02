@@ -152,3 +152,4 @@ Some possible enhancements include:
 ## Acknowledgements
 
 This project is based on the GitHub User Activity project from roadmap.sh and was implemented as part of my backend engineering learning roadmap.
+The link of the project file is: https://roadmap.sh/projects/github-user-activity
